@@ -1,0 +1,101 @@
+ID,Aluno,Idade,Curso,Matéria,Horas_Estudo_Semana,Nota
+1,Aluno_1,17,Desenvolvimento de Sistemas,Algoritmos,12,7.58
+2,Aluno_2,22,Ciência de Dados,Python,2,9.47
+3,Aluno_3,32,Ciência de Dados,Machine Learning,13,5.41
+4,Aluno_4,19,Ciência de Dados,Estatística,27,6.85
+5,Aluno_5,22,Desenvolvimento de Sistemas,Banco de Dados,17,7.72
+6,Aluno_6,23,Desenvolvimento de Sistemas,Banco de Dados,8,1.66
+7,Aluno_7,26,Desenvolvimento de Sistemas,Algoritmos,5,5.76
+8,Aluno_8,17,Desenvolvimento de Sistemas,Algoritmos,16,3.95
+9,Aluno_9,21,Ciência de Dados,SQL,8,7.65
+10,Aluno_10,19,Engenharia,Cálculo,8,8.59
+11,Aluno_11,23,Ciência de Dados,Python,9,8.41
+12,Aluno_12,22,Desenvolvimento de Sistemas,Algoritmos,36,8.1
+13,Aluno_13,18,Administração,Gestão,16,1.37
+14,Aluno_14,17,Ciência de Dados,Estatística,11,1.74
+15,Aluno_15,27,Engenharia,Cálculo,37,6.45
+16,Aluno_16,19,Engenharia,Física,63,10.0
+17,Aluno_17,23,Ciência de Dados,SQL,5,6.7
+18,Aluno_18,23,Ciência de Dados,Estatística,17,3.35
+19,Aluno_19,22,Ciência de Dados,SQL,5,8.06
+20,Aluno_20,24,Marketing,Branding,7,8.99
+21,Aluno_21,19,Ciência de Dados,Python,11,4.27
+22,Aluno_22,26,Engenharia,Física,10,6.28
+23,Aluno_23,25,Ciência de Dados,SQL,7,1.0
+24,Aluno_24,20,Administração,Finanças,35,8.54
+25,Aluno_25,23,Ciência de Dados,Machine Learning,14,8.58
+26,Aluno_26,19,Marketing,Publicidade,13,0.81
+27,Aluno_27,25,Desenvolvimento de Sistemas,Banco de Dados,9,6.79
+28,Aluno_28,22,Administração,Finanças,9,9.56
+29,Aluno_29,27,Desenvolvimento de Sistemas,Algoritmos,12,7.72
+30,Aluno_30,25,Engenharia,Cálculo,7,9.63
+31,Aluno_31,17,Desenvolvimento de Sistemas,POO,0,0.81
+32,Aluno_32,23,Engenharia,Cálculo,9,3.94
+33,Aluno_33,30,Marketing,Branding,27,7.58
+34,Aluno_34,22,Engenharia,Mecânica,10,5.53
+35,Aluno_35,21,Desenvolvimento de Sistemas,Web,5,8.67
+36,Aluno_36,17,Engenharia,Cálculo,4,7.89
+37,Aluno_37,18,Desenvolvimento de Sistemas,POO,9,8.25
+38,Aluno_38,19,Engenharia,Cálculo,9,5.99
+39,Aluno_39,17,Ciência de Dados,SQL,7,2.25
+40,Aluno_40,17,Administração,Economia,8,7.21
+41,Aluno_41,27,Ciência de Dados,Machine Learning,13,6.83
+42,Aluno_42,24,Ciência de Dados,Machine Learning,5,6.69
+43,Aluno_43,20,Marketing,Publicidade,7,7.76
+44,Aluno_44,24,Administração,Economia,5,6.17
+45,Aluno_45,21,Desenvolvimento de Sistemas,Algoritmos,13,9.42
+46,Aluno_46,26,Desenvolvimento de Sistemas,Banco de Dados,2,9.09
+47,Aluno_47,28,Ciência de Dados,Machine Learning,7,5.98
+48,Aluno_48,31,Desenvolvimento de Sistemas,Algoritmos,10,7.09
+49,Aluno_49,17,Marketing,Publicidade,67,9.89
+50,Aluno_50,18,Desenvolvimento de Sistemas,Algoritmos,5,8.45
+51,Aluno_51,22,Desenvolvimento de Sistemas,POO,5,4.48
+52,Aluno_52,22,Desenvolvimento de Sistemas,Web,11,7.53
+53,Aluno_53,23,Desenvolvimento de Sistemas,POO,10,7.81
+54,Aluno_54,30,Marketing,Branding,25,5.73
+55,Aluno_55,24,Administração,Gestão,3,4.86
+56,Aluno_56,17,Desenvolvimento de Sistemas,Web,5,2.09
+57,Aluno_57,23,Ciência de Dados,Machine Learning,8,3.81
+58,Aluno_58,26,Desenvolvimento de Sistemas,Banco de Dados,6,7.94
+59,Aluno_59,17,Marketing,Branding,20,6.03
+60,Aluno_60,28,Ciência de Dados,Python,13,5.11
+61,Aluno_61,23,Administração,Gestão,28,7.15
+62,Aluno_62,22,Ciência de Dados,Estatística,38,6.38
+63,Aluno_63,28,Administração,Gestão,7,6.07
+64,Aluno_64,32,Engenharia,Eletrônica,14,7.87
+65,Aluno_65,17,Marketing,Vendas,4,6.1
+66,Aluno_66,26,Marketing,Branding,2,3.48
+67,Aluno_67,22,Ciência de Dados,Estatística,37,3.89
+68,Aluno_68,17,Ciência de Dados,Machine Learning,3,4.99
+69,Aluno_69,27,Ciência de Dados,Python,11,7.78
+70,Aluno_70,21,Desenvolvimento de Sistemas,Banco de Dados,5,7.43
+71,Aluno_71,17,Ciência de Dados,Python,21,3.2
+72,Aluno_72,17,Ciência de Dados,Machine Learning,10,8.58
+73,Aluno_73,21,Ciência de Dados,SQL,4,9.38
+74,Aluno_74,24,Ciência de Dados,Machine Learning,12,1.12
+75,Aluno_75,22,Ciência de Dados,Python,69,9.86
+76,Aluno_76,20,Marketing,Publicidade,13,8.09
+77,Aluno_77,17,Ciência de Dados,Machine Learning,18,6.4
+78,Aluno_78,29,Engenharia,Física,65,10.0
+79,Aluno_79,25,Ciência de Dados,SQL,11,4.4
+80,Aluno_80,25,Engenharia,Eletrônica,7,4.83
+81,Aluno_81,23,Ciência de Dados,SQL,59,9.71
+82,Aluno_82,17,Ciência de Dados,Estatística,62,9.67
+83,Aluno_83,17,Ciência de Dados,Machine Learning,6,7.48
+84,Aluno_84,31,Desenvolvimento de Sistemas,Banco de Dados,6,6.78
+85,Aluno_85,19,Ciência de Dados,Estatística,20,8.74
+86,Aluno_86,31,Ciência de Dados,Machine Learning,18,7.4
+87,Aluno_87,21,Administração,RH,6,9.05
+88,Aluno_88,17,Engenharia,Eletrônica,5,5.19
+89,Aluno_89,25,Administração,Finanças,0,0.89
+90,Aluno_90,21,Ciência de Dados,Estatística,24,2.07
+91,Aluno_91,19,Desenvolvimento de Sistemas,Banco de Dados,14,5.81
+92,Aluno_92,19,Engenharia,Eletrônica,30,1.54
+93,Aluno_93,21,Engenharia,Cálculo,17,6.17
+94,Aluno_94,22,Desenvolvimento de Sistemas,Algoritmos,20,5.67
+95,Aluno_95,24,Ciência de Dados,Python,0,0.7
+96,Aluno_96,19,Ciência de Dados,Estatística,27,6.63
+97,Aluno_97,21,Ciência de Dados,Estatística,71,9.68
+98,Aluno_98,23,Administração,RH,10,2.72
+99,Aluno_99,17,Engenharia,Cálculo,11,6.77
+100,Aluno_100,25,Marketing,Vendas,21,6.92
